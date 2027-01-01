@@ -27,6 +27,21 @@ This section contains my self-made master notes, official Cisco certificates, an
 - 🔗 **Verify Badge:** [View on Credly](https://www.credly.com/badges/00480162-a945-46dd-b4c7-270fd4209580/public_url)
 
 ---
+## 4️⃣ Networking Devices and Initial Configuration
+
+- 📂 **Notes:** [Open folder](./Networking-Devices-and-Initial-Configuration/)
+- 🏆 **Certificate:** [Course Certificate](./Networking-Devices-and-Initial-Configuration/Course%20Certificate.jpg)
+- 🎖️ **Badge:** [Badge](./Networking-Devices-and-Initial-Configuration/Badge%20Certificate.jpg)
+
+---
+
+## 5️⃣ Endpoint Security
+
+- 📄 **Notes:** [Endpoint_Security_Notes.pdf](./Endpoint-Security/Endpoint_Security_Notes.pdf)
+- 🏆 **Certificate:** [Course Certificate](./Endpoint-Security/Course%20Certificate.jpg)
+- 🎖️ **Badge:** [Badge](./Endpoint-Security/Badge%20Certificate.jpg)
+
+---
 
 ## 🔗 All Verified Badges (Credly Profile)
 
