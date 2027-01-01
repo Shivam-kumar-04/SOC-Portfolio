@@ -2,7 +2,7 @@
 
 ## Completed
 - Firewall, IDS/IPS, Hashing and Encryption
-(Professor Messer SYO-701)
+(Professor Messer SY0-701)
 
 ## Upcoming
 - OSI Model, TCP/IP
