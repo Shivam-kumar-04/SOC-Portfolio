@@ -22,3 +22,7 @@ Coming soon as I progress...
 
 ## 🎓 Cisco Certifications
 See [07-Cisco-Course-Notes](./07-Cisco-Course-Notes/README.md) for completed Cisco Networking Academy courses — self-made notes, certificates, and verified Credly badges.
+
+## 📘 Security+ Knowledge (SY0-701)
+- Completed Professor Messer's free SY0-701 course (120/120 lessons)
+- Self-study only; certification exam not taken
